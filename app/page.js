@@ -39,14 +39,14 @@ const Hero = () => {
         {/* Content */}
         <div className="relative z-10 flex flex-col md:flex-row items-center justify-center h-full px-6 md:px-20">
           {/* Text Box */}
-          <div className="hero-fade max-w-xl bg-white/10 backdrop-blur-md rounded-xl p-6 md:p-10 text-white text-center md:text-left shadow-lg z-20">
+          <div className="hero-fade max-w-xl bg-white/10 backdrop-blur-md rounded-xl p-6 md:p-10 text-white  md:text-left shadow-lg z-20">
             <h1 className="text-3xl md:text-5xl font-bold text-center text-[#D4AF37] mb-4">
               Smart Way Consultancy
             </h1>
             <h2 className="text-xl md:text-2xl text-center font-medium mb-4 leading-relaxed">
               Building Better Future Together
             </h2>
-            <p className="text-sm md:text-base text-white/90 leading-relaxed">
+            <p className="text-sm md:text-base text-center text-white/90 leading-relaxed">
               UAE's Trusted Partner for Business Setup, Visa Processing, IT and Accounting Solutions.
               <br />
               At Smart Way Consultancy, we provide seamless support for entrepreneurs, investors, and united families who wish to establish themselves in the UAE. From business setup to visa services, IT solutions, and accounting & tax compliance, we handle every step so you can focus on what matters — your success.

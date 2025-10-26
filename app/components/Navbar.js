@@ -13,7 +13,7 @@ const Navbar = () => {
 
     const navItems = [
         { label: "Home", href: "/" },
-        { label: "About Us", href: "/aboutus" },
+        { label: "About Us", href: "/about" },
         { label: "Services", href: "/services" },
         { label: "FAQ", href: "/faq" },
         { label: "Contact", href: "/contact" },
