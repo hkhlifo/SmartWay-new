@@ -8,24 +8,24 @@ import { animate, inView } from "motion";
 const services = [
     {
         id: 1,
-        title: "Business Setup",
+        title: "Business & Visa",
         image: "/services/Business_setup.png",
         icon: "/icons/business.gif",
-        link: "/services/business-setup",
+        link: "/services/business-formation",
     },
     {
         id: 2,
-        title: "Visa Services",
+        title: "IT Services",
         image: "/services/Visa.png",
         icon: "/icons/visa.gif",
-        link: "/services/visa-services",
+        link: "/services/it",
     },
     {
         id: 3,
-        title: "IT & Accounting",
+        title: "Accounting Services",
         image: "/services/It&tech.png",
         icon: "/icons/it.gif",
-        link: "/services/it-accounting",
+        link: "/services/accounting",
     },
 ];
 
@@ -39,7 +39,7 @@ const ServicesTeaser = () => {
 
     return (
         <section className="relative w-full overflow-hidden bg-white py-20 px-6 md:px-20 font-sans curtain">
-            
+
             {/* Curtain Panels */}
             <div className="absolute inset-0 z-20 pointer-events-none">
                 <div className="curtain-left absolute top-0 left-0 w-1/2 h-full bg-[#1E4E9C] z-20" />

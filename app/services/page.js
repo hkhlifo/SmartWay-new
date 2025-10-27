@@ -36,7 +36,7 @@ const Service = () => {
             <div className="relative w-full min-h-screen overflow-hidden flex items-center justify-center text-center px-6 md:px-20 py-20">
                 {/* Background Image */}
                 {/* <Image
-                    src="/services/hero-bg.png" // Replace with your cinematic background
+                    src="/services/service-bg.png" 
                     alt="Smart Way Hero Background"
                     fill
                     className="object-cover object-center brightness-[0.3]"
